@@ -1,0 +1,4 @@
+amigolate.db
+__pycache__
+.env
+.env.local
